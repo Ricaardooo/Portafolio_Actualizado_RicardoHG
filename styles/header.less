@@ -1,0 +1,45 @@
+header {
+    background: @primary-color;
+    color: @white;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: @spacing-md;
+}
+
+.perfil-header {
+    display: flex;
+    align-items: center;
+    gap: @spacing-sm;
+
+    img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+    }
+
+    h2 {
+        margin: 0;
+    }
+
+    .titulo {
+        font-size: 0.9rem;
+        opacity: 0.8;
+    }
+}
+
+nav ul {
+    display: flex;
+    gap: @spacing-md;
+
+    li a {
+        font-weight: bold;
+    }
+
+    li a:hover {
+        text-decoration: underline;
+    }
+}
